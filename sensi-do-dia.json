@@ -1,16 +1,17 @@
 {
   "data": "2026-12-28",
-  "titulo": "Sensi em alta de hoje",
-  "criador": null,
-  "plataforma": "YouTube/TikTok",
+  "titulo": "Sensi para subir capa (em alta)",
+  "criador": "The Click GG (via NeuralBoost)",
+  "plataforma": "Guia em alta",
   "videoUrl": null,
+  "fonteUrl": "https://neuralboost.gg/pt-br/blog/best-sensitivity-for-free-fire-headshot",
   "valores": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
+    180,
+    175,
+    155,
+    140,
+    80,
+    125
   ],
-  "mensagem": "A sensi do dia comeca a ser atualizada diariamente. Enquanto o video em alta de hoje nao e confirmado, usa o Gerador calibrado ou o Clone com um video/print — sem numero inventado."
+  "mensagem": "Valores publicos do guia em alta, na escala 0-200. Testa no treino e adapta para o seu celular no botao abaixo."
 }

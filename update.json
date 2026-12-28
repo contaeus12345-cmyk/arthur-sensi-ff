@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
+  "versionCode": 5,
+  "versionName": "1.4",
   "apkBase64Url": "https://raw.githubusercontent.com/contaeus12345-cmyk/arthur-sensi-ff/main/ArthurSensiFF.apk.b64",
-  "sha256": "666c9742847b60e233e819a23b14b9109b67867fcefc8ec2bf1c0055817530ee",
-  "notas": "IA calibrada na escala 0-200, visual gamer novo, botoes maiores, varias armas, icone novo, aba Sensi do Dia e Premium R$ 10/mes."
+  "sha256": "89e2b230c4e0eae616bc9247d1546e6cdc25f4bc5a20eaed7025e63771c6e75f",
+  "notas": "Cadeado Premium corrigido, codigo de teste de 5 dias, clone gratis 3/dia e Sensi do Dia preenchida."
 }
