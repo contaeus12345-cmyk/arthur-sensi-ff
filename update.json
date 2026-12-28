@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 4,
+  "versionName": "1.3",
   "apkBase64Url": "https://raw.githubusercontent.com/contaeus12345-cmyk/arthur-sensi-ff/main/ArthurSensiFF.apk.b64",
-  "sha256": "0aeec5290aa9ffcc80d1dc6019e0a4bb8493e65dd5592ddaf57bb7bf9cb52ca8",
-  "notas": "Atualização automática dentro do app ligada: a partir desta versão, o app avisa e baixa as próximas atualizações sozinho."
+  "sha256": "666c9742847b60e233e819a23b14b9109b67867fcefc8ec2bf1c0055817530ee",
+  "notas": "IA calibrada na escala 0-200, visual gamer novo, botoes maiores, varias armas, icone novo, aba Sensi do Dia e Premium R$ 10/mes."
 }
