@@ -1,7 +1,1 @@
-{
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkBase64Url": "https://raw.githubusercontent.com/contaeus12345-cmyk/arthur-sensi-ff/main/ArthurSensiFF.apk.b64",
-  "sha256": "89e2b230c4e0eae616bc9247d1546e6cdc25f4bc5a20eaed7025e63771c6e75f",
-  "notas": "Cadeado Premium corrigido, codigo de teste de 5 dias, clone gratis 3/dia e Sensi do Dia preenchida."
-}
+{"versionCode": 6, "versionName": "1.5", "apkBase64Url": "https://raw.githubusercontent.com/contaeus12345-cmyk/arthur-sensi-ff/main/ArthurSensiFF.apk.b64", "sha256": "69c324e7619724624cf8a499593ac5b25719efa48ce3e1e129f644591364a8c2", "notas": "Correção do aviso de atualização: agora ele verifica ao abrir e ao voltar para o app, sem cache velho e com novas tentativas."}
