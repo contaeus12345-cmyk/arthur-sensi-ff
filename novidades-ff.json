@@ -8,7 +8,8 @@
       "data": "2026-12-27",
       "resumo": "Nos 10 anos do Free Fire, entrar no jogo entre 1º e 7 de janeiro de 2027 garante a Bisão evolutiva nível 1 de graça, sem diamantes. Missões dão até 210 tokens pra evoluir ao longo de 2027.",
       "imagem": "news-bisao.jpg",
-      "fonte": "https://pavegames.com.br/free-fire-evo-bisao-lenda-da-decada-gratis-2027/"
+      "fonte": "https://pavegames.com.br/free-fire-evo-bisao-lenda-da-decada-gratis-2027/",
+      "imagemCredito": "Foto oficial: Garena"
     },
     {
       "titulo": "⚖️ 1º de janeiro: nerf na M7, Skorp e SKS; buff na Bisão e Winchester",
@@ -17,7 +18,8 @@
       "data": "2026-12-21",
       "resumo": "M7 perde 5,9% de dano base; Skorp perde dano, penetração e 18% de precisão; SKS perde 4,4% de dano no corpo. Bisão ganha mobilidade, precisão, troca e recarga; Winchester ganha cadência e mais balas por recarga.",
       "imagem": "news-bisao.jpg",
-      "fonte": "https://www.freefiremania.com.br/noticia/free-fire-nerf-m7-skorp-sks-janeiro-2027.html"
+      "fonte": "https://www.freefiremania.com.br/noticia/free-fire-nerf-m7-skorp-sks-janeiro-2027.html",
+      "imagemCredito": "Foto oficial: Garena"
     },
     {
       "titulo": "❄️ Fim de Ano Frifas até 5 de janeiro: Castelo de Gelo e skin da Carapina",
@@ -26,7 +28,8 @@
       "data": "2026-12-15",
       "resumo": "Bermuda coberta de neve, Castelo de Gelo no lugar da Bimasakti, voo com a Coruja Glacial e jornada de missões diárias com skin exclusiva da Carapina, Parede de Gel temática, emote, foice, paraquedas e mais.",
       "imagem": "news-ob56.jpg",
-      "fonte": "https://www.freefiremania.com.br/noticia/atualizacao-free-fire-frey-castelo-de-gelo.html"
+      "fonte": "https://www.freefiremania.com.br/noticia/atualizacao-free-fire-frey-castelo-de-gelo.html",
+      "imagemCredito": "Foto oficial: Garena"
     },
     {
       "titulo": "👑 Conjunto lendário Ruínas e Gênese da Alvorada (tempo limitado)",
@@ -35,7 +38,8 @@
       "data": "2026-12-26",
       "resumo": "Dois trajes lendários do evento: Ruínas da Alvorada (azul e preto) e Gênese da Alvorada (branco e dourado), masculino e feminino, com cristais de gelo e efeitos de transformação. A Garena não anunciou preço.",
       "imagem": "news-ob56.jpg",
-      "fonte": "https://antrolab.com.br/blog/free-fire-fim-de-ano-frifas-nova-alvorada-guia-recompensas/"
+      "fonte": "https://antrolab.com.br/blog/free-fire-fim-de-ano-frifas-nova-alvorada-guia-recompensas/",
+      "imagemCredito": "Foto oficial: Garena"
     },
     {
       "titulo": "🛡️ Frey, o novo personagem da OB56",
@@ -43,8 +47,9 @@
       "selo": "confirmado",
       "data": "2026-12-15",
       "resumo": "Passiva defensiva: cada acerto aumenta a redução de dano em 1%, até 12%; 10 segundos sem acertar zeram tudo. Forte em troca longa segurando posição.",
-      "imagem": "news-ob56-capa.jpg",
-      "fonte": "https://www.freefiremania.com.br/noticia/atualizacao-free-fire-frey-castelo-de-gelo.html"
+      "imagem": "news-frey.jpg",
+      "fonte": "https://www.freefiremania.com.br/noticia/atualizacao-free-fire-frey-castelo-de-gelo.html",
+      "imagemCredito": "Foto oficial: Garena"
     },
     {
       "titulo": "🏆 10 anos de FF: pacotes de patente, Asas e eventos no BR",
@@ -53,7 +58,8 @@
       "data": "2026-12-26",
       "resumo": "A partir de 1º de janeiro de 2027: 10 eventos aleatórios no Battle Royale, pacote de ranqueada a cada 20 minutos jogados e distintivos permanentes Asa de Prata e Asa de Ouro.",
       "imagem": "news-ob56-capa.jpg",
-      "fonte": "https://nightfrag.com/free-fire-january-1-update-2027/"
+      "fonte": "https://nightfrag.com/free-fire-january-1-update-2027/",
+      "imagemCredito": "Foto oficial: Garena"
     },
     {
       "titulo": "👀 OB57: janela estimada pra meados de março de 2027 (sem data oficial)",
@@ -62,7 +68,8 @@
       "data": "2026-12-26",
       "resumo": "A Garena ainda não anunciou a OB57. Pelo ritmo das últimas atualizações (12–13 semanas), a próxima deve cair em meados de março de 2027, com servidor avançado umas 2–3 semanas antes. Data exata é chute até a Garena confirmar.",
       "imagem": "news-ob56-capa.jpg",
-      "fonte": "https://nightfrag.com/free-fire-january-1-update-2027/"
+      "fonte": "https://nightfrag.com/free-fire-january-1-update-2027/",
+      "imagemCredito": "Foto oficial: Garena"
     }
   ]
 }
