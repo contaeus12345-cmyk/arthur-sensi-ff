@@ -1,0 +1,7 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkBase64Url": "https://raw.githubusercontent.com/contaeus12345-cmyk/arthur-sensi-ff/main/ArthurSensiFF.apk.b64",
+  "sha256": "0aeec5290aa9ffcc80d1dc6019e0a4bb8493e65dd5592ddaf57bb7bf9cb52ca8",
+  "notas": "Atualização automática dentro do app ligada: a partir desta versão, o app avisa e baixa as próximas atualizações sozinho."
+}
