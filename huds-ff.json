@@ -1,0 +1,89 @@
+{
+  "atualizadoEm": "2026-12-29",
+  "itens": [
+    {
+      "titulo": "🏆 HUD 4 dedos mais curtida da comunidade",
+      "dedos": 4,
+      "estilo": "Competitivo",
+      "plataforma": "Guia",
+      "criador": "Jogadores do Free Fire Mania",
+      "codigo": "#FFHUDT6O3jDdnzOhPo7eM",
+      "fire": null,
+      "resumo": "Código de 4 dedos com mais curtidas no Free Fire Mania (1.763 curtidas em 27/12/2026). Dois indicadores: um atira/abre mira e o outro pula/agacha — trocação rápida, melhor em celular maior.",
+      "fonte": "https://neuralboost.gg/pt-br/blog/free-fire-custom-hud-two-three-and-four-finger",
+      "fonteNome": "NeuralBoost (códigos do Free Fire Mania)"
+    },
+    {
+      "titulo": "🏆 HUD 2 dedos mais curtida da comunidade",
+      "dedos": 2,
+      "estilo": "Iniciante / capa",
+      "plataforma": "Guia",
+      "criador": "Jogadores do Free Fire Mania",
+      "codigo": "#FFHUDT6O3jDTj2NZPo7eM",
+      "fire": null,
+      "resumo": "Código de 2 dedos com mais curtidas no Free Fire Mania (1.708 curtidas em 27/12/2026). Só os polegares: esquerdo anda, direito mira, atira e faz o resto — ideal pra começar e pra celular pequeno.",
+      "fonte": "https://neuralboost.gg/pt-br/blog/free-fire-custom-hud-two-three-and-four-finger",
+      "fonteNome": "NeuralBoost (códigos do Free Fire Mania)"
+    },
+    {
+      "titulo": "🏆 HUD 3 dedos mais curtida da comunidade",
+      "dedos": 3,
+      "estilo": "Rush / evolução",
+      "plataforma": "Guia",
+      "criador": "Jogadores do Free Fire Mania",
+      "codigo": "#FFHUDT6O3jEmm9vhPo7eP",
+      "fire": null,
+      "resumo": "Código de 3 dedos com mais curtidas no Free Fire Mania (1.019 curtidas em 27/12/2026). Indicador esquerdo atira no canto superior e os polegares andam e puxam a câmera — o passo mais usado pra evoluir do 2 dedos.",
+      "fonte": "https://neuralboost.gg/pt-br/blog/free-fire-custom-hud-two-three-and-four-finger",
+      "fonteNome": "NeuralBoost (códigos do Free Fire Mania)"
+    },
+    {
+      "titulo": "🇧🇷 Estilo Apelapato999 — 3 dedos X1 one-tap",
+      "dedos": 3,
+      "estilo": "X1 / one-tap",
+      "plataforma": "Guia",
+      "criador": "Apelapato999 (estilo, via BermudaFF)",
+      "codigo": "#FFHUDT6O3iiiPOzVPo7eO",
+      "fire": 42,
+      "resumo": "Modelo brasileiro em alta no estilo X1 (1v1) one-tap, compilado pelo BermudaFF: botão de atirar compacto de 42% embaixo à direita, espaço livre pra puxar o capa e gelo + troca rápida de arma no canto superior esquerdo. Inspirado no criador, segundo a fonte.",
+      "fonte": "https://bermudaff.com/huds/",
+      "fonteNome": "BermudaFF (HUDs em alta)"
+    },
+    {
+      "titulo": "🇧🇷 Estilo Nobru — 4 dedos BR competitivo",
+      "dedos": 4,
+      "estilo": "Rush BR",
+      "plataforma": "Guia",
+      "criador": "Nobru (estilo, via BermudaFF)",
+      "codigo": "#FFHUDT6O3jkr2WHBPo7eO",
+      "fire": 45,
+      "resumo": "Modelo brasileiro de 4 dedos compilado pelo BermudaFF: botão de atirar de 45% pra puxada de capa, agachar + gelo instantâneos e giro de câmera rápido. Inspirado no criador, segundo a fonte — não é o HUD oficial dele.",
+      "fonte": "https://bermudaff.com/huds/",
+      "fonteNome": "BermudaFF (HUDs em alta)"
+    },
+    {
+      "titulo": "▶️ HUD 2 dedos em alta no YouTube",
+      "dedos": 2,
+      "estilo": "Freestyle",
+      "plataforma": "YouTube",
+      "criador": "@ziaff2fingerhud",
+      "codigo": "#FFHUDT6O3jjveVyNPo7eM",
+      "fire": null,
+      "resumo": "Código de 2 dedos divulgado em vídeo em alta no YouTube (dez/2026), do criador @ziaff2fingerhud citado na descrição. Confere o código na descrição do vídeo antes de importar.",
+      "fonte": "https://www.youtube.com/watch?v=8SP2NJmZM-E",
+      "fonteNome": "YouTube · códigos HUD 2, 3 e 4 dedos"
+    },
+    {
+      "titulo": "▶️ HUD do Solo vs Squad em alta no YouTube",
+      "dedos": 0,
+      "estilo": "Ranqueada solo",
+      "plataforma": "YouTube",
+      "criador": "",
+      "codigo": "#FFHUDT6O3jz60Mz9Po7eO",
+      "fire": null,
+      "resumo": "Código de HUD divulgado na descrição de vídeo recente de ranqueada Solo vs Squad no YouTube (dez/2026). A fonte não diz quantos dedos — importa num preset reserva e confere a disposição no Treino.",
+      "fonte": "https://www.youtube.com/watch?v=M_waiISVR_A",
+      "fonteNome": "YouTube · Solo vs Squad"
+    }
+  ]
+}
