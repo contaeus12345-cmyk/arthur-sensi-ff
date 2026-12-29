@@ -1,103 +1,144 @@
 {
-  "atualizadoEm": "2026-12-28",
+  "atualizadoEm": "2026-12-29",
+  "proximaAtualizacao": "2027-01-03",
+  "intervaloDias": 5,
+  "regra": "Foto em miniatura original de cada personagem + icone original da habilidade com nome. Combo sem foto dos 4 nao entra. Personagem fora do catalogo embutido precisa trazer personagens:[{nome,habilidade,foto,icone}] com URLs https originais.",
   "itens": [
     {
-      "nome": "Rush Contra Squad — Kenta",
-      "modo": "Contra Squad",
-      "ativa": "Kenta",
+      "nome": "Combo segurar posição com Chrono",
+      "modo": "BR",
+      "estilo": "Segurar posição",
+      "ativa": "Chrono",
       "passivas": [
         "Shani",
-        "Frey",
-        "Jota"
-      ],
-      "data": "2026-12-14",
-      "resumo": "O combo do meta OB56 no CS: o Kenta atravessa a Parede de Gel com o tornado, teleporta e ganha escudo; Frey reduz o dano a cada acerto e Jota cura nos abates.",
-      "onde": "Guias e vídeos do meta OB56",
-      "fonte": "https://bittopup.com/pt/article/best-character-combination-free-fire-ob56"
-    },
-    {
-      "nome": "Caçador de capa — Ray",
-      "modo": "BR e Contra Squad",
-      "ativa": "Ray",
-      "passivas": [
-        "Jota",
-        "Diana",
-        "Shani"
-      ],
-      "data": "2026-12-14",
-      "resumo": "Marca o inimigo e derruba na hora quem estiver com 35 de Vida ou menos (buff da OB56); Diana acelera o disparo depois do abate.",
-      "onde": "Guias e vídeos do meta OB56",
-      "fonte": "https://bittopup.com/pt/article/best-character-combination-free-fire-ob56"
-    },
-    {
-      "nome": "Equipe BR — Steffie reformulada",
-      "modo": "Battle Royale (equipe)",
-      "ativa": "Steffie",
-      "passivas": [
-        "Frey",
-        "Jota",
-        "Luqueta"
-      ],
-      "data": "2026-12-14",
-      "resumo": "A Steffie nova tem 2 cargas, dá escudo temporário e recupera a armadura do squad; combo para segurar troca longa sem cair.",
-      "onde": "Guias e vídeos do meta OB56",
-      "fonte": "https://bittopup.com/pt/article/best-character-combination-free-fire-ob56"
-    },
-    {
-      "nome": "Versátil — Alok clássico",
-      "modo": "BR e Contra Squad",
-      "ativa": "Alok",
-      "passivas": [
-        "Jota",
         "Moco",
-        "Shani"
+        "Shirou"
       ],
-      "data": "2026-12-09",
-      "resumo": "O combo mais usado da ranqueada: cura e velocidade do Alok, Moco marca quem você acertou e Shani dá escudo ao usar a ativa.",
-      "onde": "Vídeos e guias de ranqueada",
-      "fonte": "https://neuralboost.gg/blog/best-character-combination-in-free-fire"
+      "data": "2026-12-28",
+      "resumo": "Para as últimas safes no BR.",
+      "onde": "Guia do meta — NeuralBoost",
+      "fonte": "https://neuralboost.gg/pt-br/blog/best-character-combination-in-free-fire",
+      "plataforma": "guia",
+      "criador": "NeuralBoost"
     },
     {
-      "nome": "Quebra-gel — Oscar",
-      "modo": "Contra Squad",
-      "ativa": "Oscar",
-      "passivas": [
-        "Jota",
-        "Hayato",
-        "Moco"
-      ],
-      "data": "2026-12-11",
-      "resumo": "O Oscar quebra as 3 primeiras Paredes de Gel do caminho e joga o inimigo longe; Hayato bate mais forte com pouca Vida.",
-      "onde": "Vídeos e guias de ranqueada",
-      "fonte": "https://pesadosgamers.com.br/conteudo/free-fire-melhores-personagens-e-combinacoes-para-o-ranqueado-em-dezembro"
-    },
-    {
-      "nome": "Rush rápido — Tatsuya",
-      "modo": "Contra Squad / Duelo",
-      "ativa": "Tatsuya",
-      "passivas": [
-        "Kelly",
-        "Hayato",
-        "Luna"
-      ],
-      "data": "2026-12-26",
-      "resumo": "Arrancada dupla do Tatsuya para fechar distância, Kelly e Luna dão velocidade e cadência, Hayato aumenta a penetração.",
-      "onde": "Vídeos de rush e duelo",
-      "fonte": "https://www.ggrankpro.com/2026/12/mejores-combos-habilidades-free-fire-de-br.html"
-    },
-    {
-      "nome": "Olho de águia — Koda",
-      "modo": "Battle Royale",
+      "nome": "Combo achar inimigos com Koda",
+      "modo": "BR",
+      "estilo": "Achar inimigos",
       "ativa": "Koda",
       "passivas": [
         "Jota",
         "Moco",
         "Shirou"
       ],
-      "data": "2026-12-09",
-      "resumo": "Koda revela inimigos escondidos a até 50m e corre mais rápido; Moco e Shirou marcam o alvo para o squad finalizar.",
-      "onde": "Vídeos e guias de ranqueada",
-      "fonte": "https://neuralboost.gg/blog/best-character-combination-in-free-fire"
+      "data": "2026-12-28",
+      "resumo": "Para achar quem está escondido no BR.",
+      "onde": "Guia do meta — NeuralBoost",
+      "fonte": "https://neuralboost.gg/pt-br/blog/best-character-combination-in-free-fire",
+      "plataforma": "guia",
+      "criador": "NeuralBoost"
+    },
+    {
+      "nome": "Combo muitas derrubadas com Ray",
+      "modo": "BR e CS",
+      "estilo": "Muitas derrubadas",
+      "ativa": "Ray",
+      "passivas": [
+        "Jota",
+        "Dasha",
+        "Shani"
+      ],
+      "data": "2026-12-28",
+      "resumo": "Indicado para BR e CS contra squads fortes.",
+      "onde": "Guia do meta — NeuralBoost",
+      "fonte": "https://neuralboost.gg/pt-br/blog/best-character-combination-in-free-fire",
+      "plataforma": "guia",
+      "criador": "NeuralBoost"
+    },
+    {
+      "nome": "Combo rush com Kenta",
+      "modo": "CS",
+      "estilo": "Rush",
+      "ativa": "Kenta",
+      "passivas": [
+        "Jota",
+        "Dasha",
+        "Shani"
+      ],
+      "data": "2026-12-28",
+      "resumo": "Para entrar primeiro no CS.",
+      "onde": "Guia do meta — NeuralBoost",
+      "fonte": "https://neuralboost.gg/pt-br/blog/best-character-combination-in-free-fire",
+      "plataforma": "guia",
+      "criador": "NeuralBoost"
+    },
+    {
+      "nome": "Combo para tudo com Alok",
+      "modo": "BR e CS",
+      "estilo": "Para tudo",
+      "ativa": "Alok",
+      "passivas": [
+        "Jota",
+        "Moco",
+        "Shani"
+      ],
+      "data": "2026-12-28",
+      "resumo": "Primeira escolha para BR e CS; cura, deixa mais rápido, marca inimigos e dá um pequeno escudo.",
+      "onde": "Guia do meta — NeuralBoost",
+      "fonte": "https://neuralboost.gg/pt-br/blog/best-character-combination-in-free-fire",
+      "plataforma": "guia",
+      "criador": "NeuralBoost"
+    },
+    {
+      "nome": "Combo versátil com Alok",
+      "modo": "Ranqueado",
+      "estilo": "Versátil (para quem está começando)",
+      "ativa": "Alok",
+      "passivas": [
+        "Jota",
+        "Kelly",
+        "Hayato"
+      ],
+      "data": "2026-12-28",
+      "resumo": "Cura, velocidade e dano, sem depender de muita técnica.",
+      "onde": "Guia do meta — Pesados Gamers",
+      "fonte": "https://pesadosgamers.com.br/conteudo/free-fire-melhores-personagens-e-combinacoes-para-o-ranqueado-em-dezembro",
+      "plataforma": "guia",
+      "criador": "Pesados Gamers"
+    },
+    {
+      "nome": "Combo BR em esquadrão com Koda",
+      "modo": "Battle Royale (BR) em esquadrão",
+      "estilo": "BR em esquadrão",
+      "ativa": "Koda",
+      "passivas": [
+        "Moco",
+        "Kelly",
+        "Hayato"
+      ],
+      "data": "2026-12-28",
+      "resumo": "Informação de sobra para escolher a briga certa.",
+      "onde": "Guia do meta — Pesados Gamers",
+      "fonte": "https://pesadosgamers.com.br/conteudo/free-fire-melhores-personagens-e-combinacoes-para-o-ranqueado-em-dezembro",
+      "plataforma": "guia",
+      "criador": "Pesados Gamers"
+    },
+    {
+      "nome": "Combo Contra Squad com Oscar",
+      "modo": "Contra Squad (CS)",
+      "estilo": "Contra Squad",
+      "ativa": "Oscar",
+      "passivas": [
+        "Jota",
+        "Hayato",
+        "Moco"
+      ],
+      "data": "2026-12-28",
+      "resumo": "Quebra o gel do adversário e marca quem sobrou para o time.",
+      "onde": "Guia do meta — Pesados Gamers",
+      "fonte": "https://pesadosgamers.com.br/conteudo/free-fire-melhores-personagens-e-combinacoes-para-o-ranqueado-em-dezembro",
+      "plataforma": "guia",
+      "criador": "Pesados Gamers"
     }
   ]
 }
